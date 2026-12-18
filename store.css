@@ -35,8 +35,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .buy .eyebrow{margin:0 0 10px;color:var(--lime)}
 .buy h1{margin:0;font-size:clamp(28px,3.2vw,38px);line-height:1.08;letter-spacing:-.01em}
 .buy .lede{margin:12px 0 0;color:var(--gray);font-size:15px}
-/* The three radios are direct children of the form, before everything else, so that
-   :checked ~ sibling rules can style the cards and switch the paid and free panels. */
+/* The three radios come first in .buy and belong to no form, so Enter on a radio submits nothing.
+   :checked ~ sibling rules style the cards and show the chosen tier's own form, or the free panel. */
 .buy{position:relative}
 .pick{position:absolute;top:0;left:0;width:1px;height:1px;margin:0;opacity:0}
 .tiers-title{margin:20px 0 12px;color:var(--gray)}
@@ -67,6 +67,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .price{text-align:right;white-space:nowrap}
 .price strong{display:block;font-size:26px;line-height:1;font-weight:700}
 .price span{display:block;margin-top:4px;color:var(--gray);font-family:var(--mono);font-size:12px}
+.price .billed{margin-top:6px;color:var(--ink);font-family:var(--sans);font-size:13px;font-weight:700}
 .hint{margin:10px 0 0;color:var(--gray);font-size:13px}
 .confirm{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:start;gap:12px;margin-top:16px;padding:14px 16px;border:1px dashed var(--line);border-radius:10px;font-size:14px;line-height:1.5;cursor:pointer}
 .confirm a{color:var(--lime);text-underline-offset:2px}
@@ -137,7 +138,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
   .wrap{width:min(calc(100% - 32px),var(--max))}
   .nav{gap:14px;font-size:10px}
   .tier-card{grid-template-columns:20px minmax(0,1fr);gap:12px}
-  .price{grid-column:2;text-align:left;display:flex;align-items:baseline;gap:8px}
+  .price{grid-column:2;text-align:left;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
+  .price .billed{flex-basis:100%;margin:0}
   .price strong{font-size:22px}
   .price span{margin:0}
   .grid,.libs,.terms,.faq{grid-template-columns:1fr}
