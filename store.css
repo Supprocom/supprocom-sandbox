@@ -30,7 +30,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .nav a:hover{color:var(--lime)}
 
 /* Store: buy box first */
-.store{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:start;padding-block:40px 72px}
+.store{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:start;padding-block:28px 72px}
 .buy{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,3vw,34px)}
 .buy .eyebrow{margin:0 0 10px;color:var(--lime)}
 .buy h1{margin:0;font-size:clamp(28px,3.2vw,38px);line-height:1.08;letter-spacing:-.01em}
@@ -39,9 +39,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
    :checked ~ sibling rules can style the cards and switch the paid and free panels. */
 .buy{position:relative}
 .pick{position:absolute;top:0;left:0;width:1px;height:1px;margin:0;opacity:0}
-.tiers-title{margin:26px 0 12px;color:var(--gray)}
-.tiers{display:grid;gap:12px}
-.tier-card{display:grid;grid-template-columns:22px minmax(0,1fr) auto;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:10px;background:var(--panel-2);cursor:pointer;transition:border-color 150ms ease,background-color 150ms ease}
+.tiers-title{margin:20px 0 12px;color:var(--gray)}
+.tiers{display:grid;gap:10px}
+.tier-card{display:grid;grid-template-columns:22px minmax(0,1fr) auto;align-items:center;gap:14px;padding:13px 18px;border:1px solid var(--line);border-radius:10px;background:var(--panel-2);cursor:pointer;transition:border-color 150ms ease,background-color 150ms ease}
 .tier-card:hover{border-color:#4a5d50}
 .dot{width:20px;height:20px;border:2px solid var(--gray);border-radius:50%;display:grid;place-items:center}
 .dot::after{content:"";width:10px;height:10px;border-radius:50%;background:transparent}
@@ -65,7 +65,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .price strong{display:block;font-size:26px;line-height:1;font-weight:700}
 .price span{display:block;margin-top:4px;color:var(--gray);font-family:var(--mono);font-size:12px}
 .hint{margin:10px 0 0;color:var(--gray);font-size:13px}
-.confirm{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:start;gap:12px;margin-top:22px;padding:14px 16px;border:1px dashed var(--line);border-radius:10px;font-size:14px;line-height:1.5;cursor:pointer}
+.confirm{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:start;gap:12px;margin-top:16px;padding:14px 16px;border:1px dashed var(--line);border-radius:10px;font-size:14px;line-height:1.5;cursor:pointer}
 .confirm a{color:var(--lime);text-underline-offset:2px}
 .confirm input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--lime)}
 .go{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;margin-top:16px;padding:16px 20px;border:0;border-radius:10px;background:var(--lime);color:var(--dark);font:700 17px/1 var(--sans);cursor:pointer;transition:filter 150ms ease}
