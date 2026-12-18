@@ -65,7 +65,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .price strong{display:block;font-size:26px;line-height:1;font-weight:700}
 .price span{display:block;margin-top:4px;color:var(--gray);font-family:var(--mono);font-size:12px}
 .hint{margin:10px 0 0;color:var(--gray);font-size:13px}
-.confirm{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:start;gap:12px;margin-top:22px;padding:14px 16px;border:1px dashed var(--line);border-radius:10px;font-size:15px;line-height:1.45;cursor:pointer}
+.confirm{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:start;gap:12px;margin-top:22px;padding:14px 16px;border:1px dashed var(--line);border-radius:10px;font-size:14px;line-height:1.5;cursor:pointer}
+.confirm a{color:var(--lime);text-underline-offset:2px}
 .confirm input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--lime)}
 .go{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;margin-top:16px;padding:16px 20px;border:0;border-radius:10px;background:var(--lime);color:var(--dark);font:700 17px/1 var(--sans);cursor:pointer;transition:filter 150ms ease}
 .go:hover{filter:brightness(1.08)}
