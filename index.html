@@ -1,40 +1,119 @@
-<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><meta name=robots content=noindex><meta name=theme-color content=#090c0a><meta name=description content="Supprocom: reusable components, libraries and tools. AGPL-3.0, or a commercial license with a Patreon membership."><title>Supprocom | Obrt mkn8rn, vl. Marko Kopričanec</title><link rel=icon href=security/avatar.png><link rel=stylesheet href=security/styles.css></head>
-<body id=top><a class=skip href=#main-content>Skip to content</a>
-<header class="header wrap"><a class="brand label" href=./ aria-label="Supprocom"><span class=mark><img src=security/avatar.png alt=""></span><span>supprocom</span></a><nav class="nav label" aria-label="Main navigation"><a href=#licensing>Licensing</a><a href=#tiers>Tiers</a><a href=#faq>FAQ</a><a href=https://github.com/Supprocom target=_blank rel=noreferrer>GitHub</a></nav></header>
+<!doctype html>
+<html lang=en>
+<head>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width, initial-scale=1">
+<meta name=robots content=noindex>
+<meta name=theme-color content=#090c0a>
+<meta name=description content="The Supprocom Commercial License: use every Supprocom .NET library in closed-source products. EUR 1 / month for one-person businesses and non-profits, EUR 100 / month for businesses.">
+<title>Supprocom Commercial License</title>
+<link rel=icon href=security/avatar.png>
+<link rel=stylesheet href=store.css>
+</head>
+<body>
+<a class=skip href=#main-content>Skip to content</a>
+<header class="top wrap">
+<a class=brand href=./><img src=security/avatar.png alt=""><span>supprocom</span></a>
+<nav class="nav label" aria-label="Main navigation"><a href=#included>Included</a><a href=#libraries>Libraries</a><a href=#faq>FAQ</a></nav>
+</header>
+
 <main id=main-content>
-<section class="hero section wrap" aria-labelledby=intro-title><div class=copy><p class="eyebrow label">Supprocom | Obrt mkn8rn, vl. Marko Kopričanec</p><h1 id=intro-title><span>Supporting Project Components</span></h1></div><div class="aside gray-text-1"><p>Supprocom groups projects by their intended role as reusable components, libraries, and tools rather than one-off application code.</p><a class="action label" href=https://github.com/Supprocom target=_blank rel=noreferrer>See the projects <span aria-hidden=true>&rarr;</span></a></div></section>
+<div class="store wrap">
+<form class=buy method=get action="https://mkn8rn.sandbox.paddle.io/pay/hsc_01ma5g8rw2j30ndqmbnyfmzh6g_rmk1zxy0n1w2g4sjj1th6rg7gkx5y1nh" aria-labelledby=buy-title>
+<input class=pick type=radio id=t-small name=price_id value=pri_01ma5fhg1wzmq3051h150ezs8f required aria-describedby=t-small-for>
+<input class=pick type=radio id=t-ent name=price_id value=pri_01ma5fhgdvsdetjk3bnqfkw6ht required aria-describedby=t-ent-for>
+<input class=pick type=radio id=t-free name=price_id value=agpl required aria-describedby=t-free-for>
+<p class="eyebrow label">Supprocom Commercial License</p>
+<h1 id=buy-title>License every Supprocom library for your business</h1>
+<p class=lede>Pick your tier. The paid tiers are for businesses only and are paid on Paddle's checkout.</p>
+<p class="tiers-title label" id=tiers-title>Choose your tier</p>
+<div class=tiers role=group aria-labelledby=tiers-title>
+<label class="tier-card t-small" for=t-small><span class=dot aria-hidden=true></span><span><span class=tier-name>Small</span><span class=tier-for id=t-small-for>For one-person businesses and non-profits.</span></span><span class=price><strong>EUR 1</strong><span>/ month</span></span></label>
+<label class="tier-card t-ent" for=t-ent><span class=dot aria-hidden=true></span><span><span class=tier-name>Enterprise</span><span class=tier-for id=t-ent-for>For businesses.</span></span><span class=price><strong>EUR 100</strong><span>/ month</span></span></label>
+<label class="tier-card t-free" for=t-free><span class=dot aria-hidden=true></span><span><span class=tier-name>Free under AGPL-3.0</span><span class=tier-for id=t-free-for>For open-source and hobby projects that follow the AGPL-3.0.</span></span><span class=price><strong>EUR 0</strong><span>AGPL-3.0</span></span></label>
+</div>
+<div class=paid>
+<p class=hint>If anyone else works for your business, choose Enterprise.</p>
+<label class=confirm for=business><input type=checkbox id=business required><span>I am a business</span></label>
+<button class=go type=submit>Continue to checkout <span aria-hidden=true>&rarr;</span></button>
+<p class=fine>Payment on Paddle's secure checkout.</p>
+</div>
+<div class=free-panel>
+<p class=free-lead>You can already use and fork everything for free under the AGPL-3.0.</p>
+<ul class=repo-links>
+<li><a href=https://github.com/Supprocom/MathBlocks>MathBlocks</a></li>
+<li><a href=https://github.com/Supprocom/NativeAllocationManagement>NativeAllocationManagement</a></li>
+<li><a href=https://github.com/Supprocom/CSharp2CUDA>CSharp2CUDA</a></li>
+<li><a href=https://github.com/Supprocom/OpenSimplexNoise>OpenSimplexNoise</a></li>
+<li><a href=https://github.com/Supprocom/Secrets>Secrets</a></li>
+<li><a href=https://github.com/Supprocom/JSONColdStore>JSONColdStore</a></li>
+<li><a href=https://github.com/Supprocom/LlamaSharp.ToolCallEnvelopes>LlamaSharp.ToolCallEnvelopes</a></li>
+</ul>
+<p class=fine>Under the AGPL-3.0 you can do whatever you want with the libraries, as long as you follow its terms, such as sharing your source code. <a href=https://www.gnu.org/licenses/agpl-3.0.html>Read the AGPL-3.0</a>.</p>
+</div>
+</form>
 
-<section class="section wrap" id=licensing aria-labelledby=licensing-title><div class=bar><h2 class=label id=licensing-title>01 / licensing</h2></div><div class=scope><div><h3>Your choice of two licenses</h3><ul>
-<li><a href=https://www.gnu.org/licenses/agpl-3.0.html target=_blank rel=noreferrer><strong>AGPL-3.0 &rarr;</strong></a>The GNU Affero General Public License v3.0, for everyone.</li>
-<li><a href=https://www.patreon.com/cw/mkn8rn/membership target=_blank rel=noreferrer><strong>Supprocom Commercial License &rarr;</strong></a>For businesses only. It lets you use the projects in closed-source products and services without the AGPL-3.0's obligations.</li>
-</ul></div></div></section>
+<section class=pitch aria-labelledby=pitch-title>
+<h2 id=pitch-title>Closed-source use, without the AGPL-3.0's obligations</h2>
+<p>Use every Supprocom library in closed-source products and services. One subscription covers one company, everyone who works for it, and all its products.</p>
+<ul class=checks>
+<li><span><strong>Every Supprocom library</strong>, including ones published later.</span></li>
+<li><span><strong>Your whole business</strong>: everyone who works for it, every product.</span></li>
+<li><span><strong>Versions you keep</strong>: after 12 paid months in a row, you keep the versions released before those 12 months began.</span></li>
+<li><span><strong>Security updates</strong> for five years from each version's release.</span></li>
+</ul>
+</section>
+</div>
 
-<section class="section wrap" id=tiers aria-labelledby=tiers-title><div class=bar><h2 class=label id=tiers-title>02 / commercial license tiers</h2></div><div class=steps>
-<a class=work href=license/#small><span class="num label">01</span><span class=name>Small: EUR 1.00 per month</span><span class=gray-text-1>The Supprocom Commercial License for one-person businesses and non-profits.</span></a>
-<a class=work href=license/#enterprise><span class="num label">02</span><span class=name>Enterprise: EUR 100.00 per month</span><span class=gray-text-1>The Supprocom Commercial License for businesses.</span></a>
-</div></section>
+<section class="section wrap" id=included aria-labelledby=included-title>
+<div class=bar><h2 class=label id=included-title>01 / what the license gives you</h2><a class=label href=https://github.com/Supprocom/MathBlocks/blob/main/COMMERCIAL-LICENSE>Full license text &rarr;</a></div>
+<div class=grid>
+<div class=card><h3>Closed-source use</h3><p>Use, modify and ship the libraries in closed-source products and services, without publishing your source code.</p></div>
+<div class=card><h3>Client work</h3><p>Deliver products built with the libraries to your clients. If a client would pay EUR 100 itself, you need the Enterprise tier.</p></div>
+<div class=card><h3>Versions you keep</h3><p>After 12 paid months in a row, you keep the versions released before those 12 months began, even after you stop.</p></div>
+<div class=card><h3>Security updates</h3><p>Free for five years from each version's release, while Supprocom and its business stay active.</p></div>
+</div>
+</section>
 
-<section class="section contact wrap" id=faq aria-labelledby=faq-title><div class=bar><h2 class=label id=faq-title>03 / commercial license FAQ</h2></div><p class="gray-text-1" style="margin:24px 0 0;max-width:620px;font-size:var(--body)">These answers are about the commercial license. Under the AGPL-3.0 you can do whatever you want with the libraries, as long as you follow its terms, such as sharing your source code.</p><div class=faq><div class=faq-list>
-<div class=faq-item><h4>Do I have to publish my source code or follow any of the AGPL-3.0 terms if I'm a member?</h4><p>No. While your business holds a membership at its tier, the commercial license applies instead.</p></div>
-<div class=faq-item><h4>Does my client need its own license if I have one?</h4><p>No, your membership covers what you deliver to them, but if the client would pay EUR 100 itself, you need the EUR 100 tier. If the client later changes or passes on the Supprocom code itself, it needs its own membership, or can use the code under the AGPL-3.0.</p></div>
-<div class=faq-item><h4>I'm a contractor for a company that's already a member. Do I need my own?</h4><p>No, while you work for them, their license covers what you build and deliver for them. For other clients or your own products, you need your own membership or the AGPL-3.0.</p></div>
-<div class=faq-item><h4>Do I need one license per project, developer or product?</h4><p>No, one membership covers every Supprocom project, everyone who works for your business and all your products. Each separate company needs its own.</p></div>
-<div class=faq-item><h4>What happens to software I already delivered if I end my membership?</h4><p>Nothing. Copies delivered while you were a member stay licensed for your clients and users, as delivered.</p></div>
-<div class=faq-item><h4>Can I keep using the libraries after I stop?</h4><p>Yes: after 12 paid months in a row, you keep the versions released before those 12 months began. For anything else, the AGPL-3.0 applies again.</p></div>
-<div class=faq-item><h4>My one-person business hired someone. What now?</h4><p>Move to the EUR 100 tier from the next month. The EUR 1 tier is only for a business where you are the only person working.</p></div>
-<div class=faq-item><h4>Do I get invoices?</h4><p>Yes, from Patreon. Patreon sells the membership, so it issues your invoice or receipt, with any VAT on it.</p></div>
-<div class=faq-item><h4>Does a GitHub sponsorship give me the license?</h4><p>No, sponsoring mkn8rn on GitHub is a donation. Only a Patreon membership gives the license.</p></div>
-<div class=faq-item><h4>Can I use AI coding assistants on code that uses these libraries?</h4><p>Yes, if you take reasonable steps so the provider doesn't train on your code, such as turning training off. Only training AI models on the libraries themselves is ruled out under the commercial license.</p></div>
-<div class=faq-item><h4>What can't I do?</h4><p>Under the commercial license, you can't sell or license the libraries on their own or train AI models on them, and under either license you keep the copyright notices. Building and selling your own products with them is fine.</p></div>
-<div class=faq-item><h4>Do I get security fixes?</h4><p>Yes, free for five years from each version's release, while Supprocom and its business stay active. Each release's notes give the end date.</p></div>
-<div class=faq-item><h4>I'm using it for a hobby project. Do I need this?</h4><p>No, you can use it for free under the AGPL-3.0, as long as you follow its terms. The commercial license is only for businesses that don't want to follow them.</p></div>
-</div></div><p class="gray-text-1" style="margin:24px 0 0;max-width:620px;font-size:var(--body)">The full terms are in the <code>COMMERCIAL-LICENSE</code> file of each repository; the files in each repository control. Third-party components keep their own licenses.</p></section>
+<section class="section wrap" id=libraries aria-labelledby=libraries-title>
+<div class=bar><h2 class=label id=libraries-title>02 / libraries covered</h2><a class=label href=https://github.com/orgs/Supprocom/repositories>All repositories &rarr;</a></div>
+<ul class=libs>
+<li><a href=https://github.com/Supprocom/MathBlocks><strong>MathBlocks</strong><span>Deterministic typed computation graphs for parallel CPU and CUDA execution in .NET.</span></a></li>
+<li><a href=https://github.com/Supprocom/NativeAllocationManagement><strong>NativeAllocationManagement</strong><span>Analyzer-enforced native allocators for predictable memory management in .NET.</span></a></li>
+<li><a href=https://github.com/Supprocom/CSharp2CUDA><strong>CSharp2CUDA</strong></a></li>
+<li><a href=https://github.com/Supprocom/OpenSimplexNoise><strong>OpenSimplexNoise</strong><span>Deterministic 2D, 3D, and 4D OpenSimplex noise for .NET.</span></a></li>
+<li><a href=https://github.com/Supprocom/Secrets><strong>Secrets</strong><span>Portable secrets and local-options management for .NET with pluggable external providers.</span></a></li>
+<li><a href=https://github.com/Supprocom/JSONColdStore><strong>JSONColdStore</strong><span>File-based JSON storage for EFC apps that need local cold data without a database server.</span></a></li>
+<li><a href=https://github.com/Supprocom/LlamaSharp.ToolCallEnvelopes><strong>LlamaSharp.ToolCallEnvelopes</strong><span>Schema-derived grammars and JSON envelopes for LlamaSharp tool calls.</span></a></li>
+</ul>
+<p class=note>The license covers every Supprocom project published under the AGPL-3.0, including ones published later.</p>
+</section>
 
-<section class="section contact wrap" aria-labelledby=pages-title><div class=bar><h2 class=label id=pages-title>04 / more</h2></div><div class=contact-wrap><div class=contacts>
-<a class=contact-row href=security/><span class=label>01</span><strong>Security policy</strong><span class=arrow aria-hidden=true>&rarr;</span></a>
-<a class=contact-row href=privacy/><span class=label>02</span><strong>Privacy notice</strong><span class=arrow aria-hidden=true>&rarr;</span></a>
-<a class=contact-row href=https://github.com/Supprocom target=_blank rel=noreferrer><span class=label>03</span><strong>GitHub</strong><span class=arrow aria-hidden=true>&rarr;</span></a>
-<a class=contact-row href=https://mkn8rn.com target=_blank rel=noreferrer><span class=label>04</span><strong>mkn8rn.com</strong><span class=arrow aria-hidden=true>&rarr;</span></a>
-</div></div></section>
+<section class="section wrap" id=terms aria-labelledby=terms-title>
+<div class=bar><h2 class=label id=terms-title>03 / before you buy</h2></div>
+<div class=terms>
+<div class=term><h3>Businesses only</h3><p>We may ask for your business's legal name, address and registration or tax number. If they are invalid, not given within 30 days, or don't show that you are a business, we may end your subscription and refund it.</p></div>
+<div class=term><h3>Which tier?</h3><p>One-person business means you are the only person working for it. If anyone else works for your business, choose Enterprise. Non-profits can choose Small.</p></div>
+<div class=term><h3>What you can't do</h3><p>You can't sell or license the libraries on their own or train AI models on them, and you keep the copyright notices. Building and selling your own products with them is fine.</p></div>
+<div class=term><h3>The full terms</h3><p>The license text is in the COMMERCIAL-LICENSE file of each repository, and that file controls. <a href=https://github.com/Supprocom/MathBlocks/blob/main/COMMERCIAL-LICENSE>Read the full license text</a>.</p></div>
+</div>
+</section>
+
+<section class="section wrap" id=faq aria-labelledby=faq-title>
+<div class=bar><h2 class=label id=faq-title>04 / questions</h2></div>
+<div class=faq>
+<div><h3>Do I need one license per project, developer or product?</h3><p>No, one subscription covers every Supprocom project, everyone who works for your business and all your products. Each separate company needs its own.</p></div>
+<div><h3>I'm a contractor for a company that already has one. Do I need my own?</h3><p>No, while you work for them, their license covers what you build and deliver for them. For other clients or your own products, you need your own subscription or the AGPL-3.0.</p></div>
+<div><h3>What happens to software I already delivered if I stop?</h3><p>Nothing. Copies delivered while you were subscribed stay licensed for your clients and users, as delivered.</p></div>
+<div><h3>Can I use AI coding assistants on code that uses these libraries?</h3><p>Yes, if you take reasonable steps so the provider doesn't train on your code, such as turning training off.</p></div>
+</div>
+<div class=again><p>Ready? Choose your tier at the top.</p><a href=#main-content>Choose a tier <span aria-hidden=true>&uarr;</span></a></div>
+</section>
 </main>
-<footer class="footer wrap"><span>mkn8rn, obrt za računalno programiranje i usluge, vl. Marko Kopričanec, Ulica Ivana Gundulića 98, 48260 Križevci, Republic of Croatia</span><span>MBO: 99342758</span></footer></body></html>
+
+<footer class="foot wrap">
+<div class=foot-links><a href=https://github.com/Supprocom/MathBlocks/blob/main/COMMERCIAL-LICENSE>License text</a><a href=privacy/>Privacy notice</a><a href=security/>Security policy</a><a href=https://github.com/Supprocom>GitHub</a><a href=https://mkn8rn.com>mkn8rn.com</a></div>
+<div class=legal><span>mkn8rn, obrt za računalno programiranje i usluge, vl. Marko Kopričanec, Ulica Ivana Gundulića 98, 48260 Križevci, Republic of Croatia</span><span>MBO: 99342758</span></div>
+</footer>
+</body>
+</html>
