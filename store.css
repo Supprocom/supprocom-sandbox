@@ -51,7 +51,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 #t-small:focus-visible~.tiers .t-small,#t-ent:focus-visible~.tiers .t-ent,#t-free:focus-visible~.tiers .t-free{outline:2px solid var(--lime);outline-offset:3px}
 .t-free .price strong{color:var(--gray)}
 .free-panel{display:none;margin-top:22px;padding:18px;border:1px solid var(--line);border-radius:10px;background:var(--panel-2)}
-#t-free:checked~.paid{display:none}
+.paid{display:none}
+#t-small:checked~.paid-small,#t-ent:checked~.paid-ent{display:block}
+#t-small:checked~.go-off,#t-ent:checked~.go-off,#t-free:checked~.go-off{display:none}
+.go.go-off{margin-top:20px;background:var(--panel-2);color:var(--gray);border:1px dashed var(--line);cursor:default}
 #t-free:checked~.free-panel{display:block}
 .free-lead{margin:0;font-weight:700;font-size:17px}
 .repo-links{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
@@ -70,6 +73,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .confirm input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--lime)}
 .go{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;margin-top:16px;padding:16px 20px;border:0;border-radius:10px;background:var(--lime);color:var(--dark);font:700 17px/1 var(--sans);cursor:pointer;transition:filter 150ms ease}
 .go:hover{filter:brightness(1.08)}
+.go.go-off:hover{filter:none}
 .fine{margin:12px 0 0;color:var(--gray);font-size:13px;text-align:center}
 
 .pitch{padding-top:8px}
