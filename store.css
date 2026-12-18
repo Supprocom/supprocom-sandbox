@@ -30,8 +30,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .nav a:hover{color:var(--lime)}
 
 /* Store: buy box first */
-.store{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:start;padding-block:28px 20px}
-.buy{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,3vw,34px)}
+.store{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:start;padding-block:12px 10px}
+.buy{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px clamp(22px,3vw,34px)}
 .buy .eyebrow{margin:0 0 10px;color:var(--lime);font-weight:400;line-height:inherit}
 .buy .lede{margin:12px 0 0;color:var(--gray);font-size:15px}
 /* The three radios come first in .buy and belong to no form, so Enter on a radio submits nothing.
@@ -102,14 +102,67 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .bar h2{margin:0;color:var(--lime);font-weight:400}
 .bar a{color:var(--lime);text-decoration:none}
 .bar a:hover{text-decoration:underline}
-.section.first{padding-top:20px}
+.section.first{padding-top:8px}
+.first .bar{padding-bottom:10px;margin-bottom:16px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 .carousel{position:relative}
 .cr{position:absolute;top:0;left:0;width:1px;height:1px;margin:0;opacity:0}
-.track{display:grid;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
+.track{overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
+.cr-x{display:none}
+.strip{display:flex;transform:translateX(-100%)}
+.slide{flex:0 0 100%;min-width:0;display:grid;grid-template-columns:56px minmax(0,1fr) 56px;align-items:center;gap:16px;padding:14px 18px;text-align:center;visibility:hidden}
+.slide.clone{visibility:visible}
+#s1:checked~.track .strip,#f1:checked~.track .strip,#b1:checked~.track .strip{transform:translateX(-100%)}
+#s1:checked~.track .slide:nth-child(2),#f1:checked~.track .slide:nth-child(2),#b1:checked~.track .slide:nth-child(2){visibility:visible}
+#s1:checked~.dots label:nth-child(1)::before,#f1:checked~.dots label:nth-child(1)::before,#b1:checked~.dots label:nth-child(1)::before{background:var(--lime)}
+#s1:checked~.track .slide:nth-child(2){animation:car-fade .4s ease-in-out}
+#f1:checked~.track .strip{animation:car-f1 .4s ease-in-out}
+#b1:checked~.track .strip{animation:car-b1 .4s ease-in-out}
+#f1:checked~.track .slide:nth-child(8),#b1:checked~.track .slide:nth-child(3){animation:car-keep .4s}
+#s2:checked~.track .strip,#f2:checked~.track .strip,#b2:checked~.track .strip{transform:translateX(-200%)}
+#s2:checked~.track .slide:nth-child(3),#f2:checked~.track .slide:nth-child(3),#b2:checked~.track .slide:nth-child(3){visibility:visible}
+#s2:checked~.dots label:nth-child(2)::before,#f2:checked~.dots label:nth-child(2)::before,#b2:checked~.dots label:nth-child(2)::before{background:var(--lime)}
+#s2:checked~.track .slide:nth-child(3){animation:car-fade .4s ease-in-out}
+#f2:checked~.track .strip{animation:car-f2 .4s ease-in-out}
+#b2:checked~.track .strip{animation:car-b2 .4s ease-in-out}
+#f2:checked~.track .slide:nth-child(2),#b2:checked~.track .slide:nth-child(4){animation:car-keep .4s}
+#s3:checked~.track .strip,#f3:checked~.track .strip,#b3:checked~.track .strip{transform:translateX(-300%)}
+#s3:checked~.track .slide:nth-child(4),#f3:checked~.track .slide:nth-child(4),#b3:checked~.track .slide:nth-child(4){visibility:visible}
+#s3:checked~.dots label:nth-child(3)::before,#f3:checked~.dots label:nth-child(3)::before,#b3:checked~.dots label:nth-child(3)::before{background:var(--lime)}
+#s3:checked~.track .slide:nth-child(4){animation:car-fade .4s ease-in-out}
+#f3:checked~.track .strip{animation:car-f3 .4s ease-in-out}
+#b3:checked~.track .strip{animation:car-b3 .4s ease-in-out}
+#f3:checked~.track .slide:nth-child(3),#b3:checked~.track .slide:nth-child(5){animation:car-keep .4s}
+#s4:checked~.track .strip,#f4:checked~.track .strip,#b4:checked~.track .strip{transform:translateX(-400%)}
+#s4:checked~.track .slide:nth-child(5),#f4:checked~.track .slide:nth-child(5),#b4:checked~.track .slide:nth-child(5){visibility:visible}
+#s4:checked~.dots label:nth-child(4)::before,#f4:checked~.dots label:nth-child(4)::before,#b4:checked~.dots label:nth-child(4)::before{background:var(--lime)}
+#s4:checked~.track .slide:nth-child(5){animation:car-fade .4s ease-in-out}
+#f4:checked~.track .strip{animation:car-f4 .4s ease-in-out}
+#b4:checked~.track .strip{animation:car-b4 .4s ease-in-out}
+#f4:checked~.track .slide:nth-child(4),#b4:checked~.track .slide:nth-child(6){animation:car-keep .4s}
+#s5:checked~.track .strip,#f5:checked~.track .strip,#b5:checked~.track .strip{transform:translateX(-500%)}
+#s5:checked~.track .slide:nth-child(6),#f5:checked~.track .slide:nth-child(6),#b5:checked~.track .slide:nth-child(6){visibility:visible}
+#s5:checked~.dots label:nth-child(5)::before,#f5:checked~.dots label:nth-child(5)::before,#b5:checked~.dots label:nth-child(5)::before{background:var(--lime)}
+#s5:checked~.track .slide:nth-child(6){animation:car-fade .4s ease-in-out}
+#f5:checked~.track .strip{animation:car-f5 .4s ease-in-out}
+#b5:checked~.track .strip{animation:car-b5 .4s ease-in-out}
+#f5:checked~.track .slide:nth-child(5),#b5:checked~.track .slide:nth-child(7){animation:car-keep .4s}
+#s6:checked~.track .strip,#f6:checked~.track .strip,#b6:checked~.track .strip{transform:translateX(-600%)}
+#s6:checked~.track .slide:nth-child(7),#f6:checked~.track .slide:nth-child(7),#b6:checked~.track .slide:nth-child(7){visibility:visible}
+#s6:checked~.dots label:nth-child(6)::before,#f6:checked~.dots label:nth-child(6)::before,#b6:checked~.dots label:nth-child(6)::before{background:var(--lime)}
+#s6:checked~.track .slide:nth-child(7){animation:car-fade .4s ease-in-out}
+#f6:checked~.track .strip{animation:car-f6 .4s ease-in-out}
+#b6:checked~.track .strip{animation:car-b6 .4s ease-in-out}
+#f6:checked~.track .slide:nth-child(6),#b6:checked~.track .slide:nth-child(8){animation:car-keep .4s}
+#s7:checked~.track .strip,#f7:checked~.track .strip,#b7:checked~.track .strip{transform:translateX(-700%)}
+#s7:checked~.track .slide:nth-child(8),#f7:checked~.track .slide:nth-child(8),#b7:checked~.track .slide:nth-child(8){visibility:visible}
+#s7:checked~.dots label:nth-child(7)::before,#f7:checked~.dots label:nth-child(7)::before,#b7:checked~.dots label:nth-child(7)::before{background:var(--lime)}
+#s7:checked~.track .slide:nth-child(8){animation:car-fade .4s ease-in-out}
+#f7:checked~.track .strip{animation:car-f7 .4s ease-in-out}
+#b7:checked~.track .strip{animation:car-b7 .4s ease-in-out}
+#f7:checked~.track .slide:nth-child(7),#b7:checked~.track .slide:nth-child(2){animation:car-keep .4s}
+.clone .arr{cursor:default}
 .cr:focus-visible~.track{outline:2px solid var(--lime);outline-offset:3px}
-.slide{grid-area:1/1;display:grid;grid-template-columns:56px minmax(0,1fr) 56px;align-items:center;gap:16px;padding:26px 18px;text-align:center;visibility:hidden}
-#s1:checked~.track .slide:nth-child(1),#s2:checked~.track .slide:nth-child(2),#s3:checked~.track .slide:nth-child(3),#s4:checked~.track .slide:nth-child(4),#s5:checked~.track .slide:nth-child(5),#s6:checked~.track .slide:nth-child(6),#s7:checked~.track .slide:nth-child(7){visibility:visible}
 .sl-body a{text-decoration:none}
 .sl-body strong{font-family:var(--mono);font-size:22px;overflow-wrap:anywhere}
 .sl-body a:hover strong{color:var(--lime)}
@@ -120,19 +173,43 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .dots{display:flex;justify-content:center;gap:2px;margin-top:10px}
 .dots label{display:grid;place-items:center;width:22px;height:22px;cursor:pointer}
 .dots label::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--line)}
-#s1:checked~.dots label:nth-child(1)::before,#s2:checked~.dots label:nth-child(2)::before,#s3:checked~.dots label:nth-child(3)::before,#s4:checked~.dots label:nth-child(4)::before,#s5:checked~.dots label:nth-child(5)::before,#s6:checked~.dots label:nth-child(6)::before,#s7:checked~.dots label:nth-child(7)::before{background:var(--lime)}
-#auto:checked~.track .slide{animation:prod-roll 35s linear infinite}
-#auto:checked~.dots label::before{animation:dot-roll 35s linear infinite}
-#auto:checked~.track .slide:nth-child(2),#auto:checked~.dots label:nth-child(2)::before{animation-delay:5s}
-#auto:checked~.track .slide:nth-child(3),#auto:checked~.dots label:nth-child(3)::before{animation-delay:10s}
-#auto:checked~.track .slide:nth-child(4),#auto:checked~.dots label:nth-child(4)::before{animation-delay:15s}
-#auto:checked~.track .slide:nth-child(5),#auto:checked~.dots label:nth-child(5)::before{animation-delay:20s}
-#auto:checked~.track .slide:nth-child(6),#auto:checked~.dots label:nth-child(6)::before{animation-delay:25s}
-#auto:checked~.track .slide:nth-child(7),#auto:checked~.dots label:nth-child(7)::before{animation-delay:30s}
-.carousel:is(:hover,:focus-within) #auto~.track .slide,.carousel:is(:hover,:focus-within) #auto~.dots label::before{animation-play-state:paused}
-@keyframes prod-roll{0%,14.286%{visibility:visible}14.287%,100%{visibility:hidden}}
+#auto:checked~.track .strip{animation-name:car-move;animation-duration:17.5s;animation-timing-function:ease-in-out;animation-iteration-count:infinite}
+#auto:checked~.track .slide:not(.clone){animation-name:car-vis;animation-duration:17.5s;animation-timing-function:linear;animation-iteration-count:infinite}
+#auto:checked~.track .slide:nth-child(2){animation-name:car-vis1}
+#auto:checked~.track .slide:nth-child(3){animation-delay:2.1s}
+#auto:checked~.track .slide:nth-child(4){animation-delay:4.6s}
+#auto:checked~.track .slide:nth-child(5){animation-delay:7.1s}
+#auto:checked~.track .slide:nth-child(6){animation-delay:9.6s}
+#auto:checked~.track .slide:nth-child(7){animation-delay:12.1s}
+#auto:checked~.track .slide:nth-child(8){animation-delay:14.6s}
+#auto:checked~.dots label::before{animation-name:dot-roll;animation-duration:17.5s;animation-timing-function:linear;animation-iteration-count:infinite}
+#auto:checked~.dots label:nth-child(2)::before{animation-delay:2.5s}
+#auto:checked~.dots label:nth-child(3)::before{animation-delay:5s}
+#auto:checked~.dots label:nth-child(4)::before{animation-delay:7.5s}
+#auto:checked~.dots label:nth-child(5)::before{animation-delay:10s}
+#auto:checked~.dots label:nth-child(6)::before{animation-delay:12.5s}
+#auto:checked~.dots label:nth-child(7)::before{animation-delay:15s}
+.carousel:is(:hover,:focus-within) #auto:checked~.track .strip,.carousel:is(:hover,:focus-within) #auto:checked~.track .slide,.carousel:is(:hover,:focus-within) #auto:checked~.dots label::before{animation-play-state:paused}
+@keyframes car-move{0.0000%,12.0000%{transform:translateX(-100%)}14.2857%,26.2857%{transform:translateX(-200%)}28.5714%,40.5714%{transform:translateX(-300%)}42.8571%,54.8571%{transform:translateX(-400%)}57.1429%,69.1429%{transform:translateX(-500%)}71.4286%,83.4286%{transform:translateX(-600%)}85.7143%,97.7143%{transform:translateX(-700%)}100%{transform:translateX(-800%)}}
+@keyframes car-f1{from{transform:translateX(-700%)}to{transform:translateX(-800%)}}
+@keyframes car-b1{from{transform:translateX(-200%)}to{transform:translateX(-100%)}}
+@keyframes car-f2{from{transform:translateX(-100%)}to{transform:translateX(-200%)}}
+@keyframes car-b2{from{transform:translateX(-300%)}to{transform:translateX(-200%)}}
+@keyframes car-f3{from{transform:translateX(-200%)}to{transform:translateX(-300%)}}
+@keyframes car-b3{from{transform:translateX(-400%)}to{transform:translateX(-300%)}}
+@keyframes car-f4{from{transform:translateX(-300%)}to{transform:translateX(-400%)}}
+@keyframes car-b4{from{transform:translateX(-500%)}to{transform:translateX(-400%)}}
+@keyframes car-f5{from{transform:translateX(-400%)}to{transform:translateX(-500%)}}
+@keyframes car-b5{from{transform:translateX(-600%)}to{transform:translateX(-500%)}}
+@keyframes car-f6{from{transform:translateX(-500%)}to{transform:translateX(-600%)}}
+@keyframes car-b6{from{transform:translateX(-700%)}to{transform:translateX(-600%)}}
+@keyframes car-f7{from{transform:translateX(-600%)}to{transform:translateX(-700%)}}
+@keyframes car-b7{from{transform:translateX(-100%)}to{transform:translateX(0%)}}
+@keyframes car-keep{0%,100%{visibility:visible}}
+@keyframes car-fade{from{opacity:0}to{opacity:1}}
+@keyframes car-vis{0%,16.571%{visibility:visible}16.572%,100%{visibility:hidden}}
+@keyframes car-vis1{0%,14.286%{visibility:visible}14.287%,100%{visibility:hidden}}
 @keyframes dot-roll{0%,14.286%{background:var(--lime)}14.287%,100%{background:var(--line)}}
-.note{margin:22px 0 0;color:var(--gray);font-size:14px;max-width:720px}
 .terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
 .term{padding:22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
 .term h3{margin:0 0 8px;font-size:18px}
@@ -186,4 +263,4 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
   .legal span{display:block}
   .legal span+span{margin-top:10px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}#auto:checked~.track .slide,#auto:checked~.dots label::before{animation:none}#auto:checked~.track .slide:nth-child(1){visibility:visible}#auto:checked~.dots label:nth-child(1)::before{background:var(--lime)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.carousel .strip,.carousel .slide,.carousel .dots label::before{animation:none!important}#auto:checked~.track .slide:nth-child(2){visibility:visible}#auto:checked~.dots label:nth-child(1)::before{background:var(--lime)}}
