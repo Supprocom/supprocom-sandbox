@@ -101,14 +101,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .bar h2{margin:0;color:var(--lime);font-weight:400}
 .bar a{color:var(--lime);text-decoration:none}
 .bar a:hover{text-decoration:underline}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap)}
-.card h3{margin:0 0 8px;font-size:18px;line-height:1.25}
-.card p{margin:0;color:var(--gray);font-size:15px}
 .libs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--gap)}
 .libs a{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none}
 .libs a:hover strong{color:var(--lime)}
 .libs strong{display:block;font-family:var(--mono);font-size:15px}
 .libs span{display:block;margin-top:2px;color:var(--gray);font-size:14px}
+.libs .for{margin-top:8px;color:var(--ink);font-size:14px;line-height:1.45}
 .note{margin:22px 0 0;color:var(--gray);font-size:14px;max-width:720px}
 .terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
 .term{padding:22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
@@ -142,7 +140,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 
 @media(max-width:900px){
   .store{grid-template-columns:1fr;padding-block:20px 48px}
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:600px){
   .wrap{width:min(calc(100% - 32px),var(--max))}
@@ -152,7 +149,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
   .price .billed{margin-top:4px}
   .price strong{font-size:22px}
   .bill{margin-left:0}
-  .grid,.libs,.terms,.faq{grid-template-columns:1fr}
+  .libs,.terms,.faq{grid-template-columns:1fr}
   .section{padding-block:40px}
   .bar{display:block}
   .bar a{display:inline-block;margin-top:8px}
