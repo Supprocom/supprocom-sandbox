@@ -69,6 +69,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .repo-links{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .repo-links a{display:inline-block;padding:7px 11px;border:1px solid var(--line);border-radius:8px;font-family:var(--mono);font-size:13px;text-decoration:none}
 .repo-links a:hover{border-color:var(--lime);color:var(--lime)}
+.free-panel .all-repos{display:inline-block;margin-top:14px;color:var(--lime);text-decoration:none}
+.free-panel .all-repos:hover{text-decoration:underline}
 .free-panel .fine{text-align:left}
 .free-panel .fine a{color:var(--lime)}
 .tier-name{display:block;font-weight:700;font-size:18px;line-height:1.2}
