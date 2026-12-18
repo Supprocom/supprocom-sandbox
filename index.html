@@ -8,7 +8,7 @@
 <meta name=description content="The Supprocom Commercial License: use every Supprocom .NET library in closed-source products, while your subscription is ongoing. EUR 1 / month, billed yearly at EUR 12, for one-person businesses and non-profits, EUR 100 / month or EUR 1,000 / year for businesses.">
 <title>Supprocom Commercial License</title>
 <link rel=icon href=security/avatar.png>
-<link rel=stylesheet href="store.css?v=2026-12-18.6">
+<link rel=stylesheet href="store.css?v=2026-12-18.7">
 </head>
 <body>
 <a class=skip href=#main-content>Skip to content</a>
@@ -24,8 +24,7 @@
 <input class=pick type=radio id=t-ent-m name=tier aria-describedby=t-ent-for>
 <input class=pick type=radio id=t-ent-y name=tier aria-describedby=t-ent-for>
 <input class=pick type=radio id=t-free name=tier aria-describedby=t-free-for>
-<p class="eyebrow label">Supprocom Commercial License</p>
-<h1 id=buy-title>License every Supprocom library for your business</h1>
+<h1 class="eyebrow label" id=buy-title>Supprocom Commercial License</h1>
 <p class=lede>Pick your tier. The paid tiers are for businesses only and are paid on Paddle's checkout.</p>
 <p class="tiers-title label" id=tiers-title>Choose your tier</p>
 <div class=tiers role=group aria-labelledby=tiers-title>
@@ -83,15 +82,40 @@
 <ul class=checks>
 <li><span><strong>Every Supprocom library</strong>, including ones published later, while your subscription is ongoing.</span></li>
 <li><span><strong>Your whole business</strong>: everyone who works for it, every product.</span></li>
-<li><span><strong>Versions you keep</strong>: after 12 paid months in a row, you keep the versions released before those 12 months began, unless the license ends because you broke its terms.</span></li>
+<li><span><strong>Versions you keep</strong>: after 12 paid months in a row, you keep the versions released before those 12 months began, unless the license ends because you broke its terms. Paying yearly counts too: one paid year is 12 paid months in a row.</span></li>
 <li><span><strong>Security updates</strong> for five years from each version's release, for the versions your license covers.</span></li>
 <li><span><strong>Client work</strong>: deliver products built with the libraries to your clients. If a client would pay EUR 100 itself, you need the Enterprise tier. Your client may use what you deliver as delivered; changing or redistributing it needs its own license.</span></li>
 </ul>
 </section>
 </div>
 
+<section class="section wrap first" id=products aria-labelledby=products-title>
+<div class=bar><h2 class=label id=products-title>01 / supprocom products</h2><a class=label href=https://github.com/orgs/Supprocom/repositories>All repositories &rarr;</a></div>
+<div class=carousel>
+<input class=cr type=radio name=prod id=auto checked aria-label="Show the products in turn">
+<input class=cr type=radio name=prod id=s1 aria-label="CSharp2CUDA">
+<input class=cr type=radio name=prod id=s2 aria-label="JSONColdStore">
+<input class=cr type=radio name=prod id=s3 aria-label="LlamaSharp.ToolCallEnvelopes">
+<input class=cr type=radio name=prod id=s4 aria-label="MathBlocks">
+<input class=cr type=radio name=prod id=s5 aria-label="NativeAllocationManagement">
+<input class=cr type=radio name=prod id=s6 aria-label="OpenSimplexNoise">
+<input class=cr type=radio name=prod id=s7 aria-label="Secrets">
+<div class=track>
+<div class=slide><label class=arr for=s7><span aria-hidden=true>&lsaquo;</span><span class=vh>Previous product</span></label><div class=sl-body><a href=https://github.com/Supprocom/CSharp2CUDA/blob/main/README.md><strong>CSharp2CUDA</strong></a><p class=what>Turns regular C# static methods into CUDA code.</p><p class=for>For C# programs that want to move bounded, value-oriented numerical code onto a GPU, without rewriting it in CUDA or learning CUDA syntax.</p></div><label class=arr for=s2><span aria-hidden=true>&rsaquo;</span><span class=vh>Next product</span></label></div>
+<div class=slide><label class=arr for=s1><span aria-hidden=true>&lsaquo;</span><span class=vh>Previous product</span></label><div class=sl-body><a href=https://github.com/Supprocom/JSONColdStore/blob/main/README.md><strong>JSONColdStore</strong></a><p class=what>File-based JSON storage for EFC apps that need local cold data without a database server.</p><p class=for>For local applications that want durable, file-based JSON storage without managing a database server, for cold or append-heavy records such as logs, history, messages and events.</p></div><label class=arr for=s3><span aria-hidden=true>&rsaquo;</span><span class=vh>Next product</span></label></div>
+<div class=slide><label class=arr for=s2><span aria-hidden=true>&lsaquo;</span><span class=vh>Previous product</span></label><div class=sl-body><a href=https://github.com/Supprocom/LlamaSharp.ToolCallEnvelopes/blob/main/README.md><strong>LlamaSharp.ToolCallEnvelopes</strong></a><p class=what>Schema-derived grammars and JSON envelopes for LlamaSharp tool calls.</p><p class=for>For .NET 10 applications that run a local LlamaSharp model and want one JSON shape for answers and tool requests, with prompt, grammar and parser kept together.</p></div><label class=arr for=s4><span aria-hidden=true>&rsaquo;</span><span class=vh>Next product</span></label></div>
+<div class=slide><label class=arr for=s3><span aria-hidden=true>&lsaquo;</span><span class=vh>Previous product</span></label><div class=sl-body><a href=https://github.com/Supprocom/MathBlocks/blob/main/README.md><strong>MathBlocks</strong></a><p class=what>Deterministic typed computation graphs for parallel CPU and CUDA execution in .NET.</p><p class=for>For .NET 10 programs that build typed computation graphs and need the same result on CoreCLR and CUDA. You don't need CUDA to build programs or evaluate them on CoreCLR.</p></div><label class=arr for=s5><span aria-hidden=true>&rsaquo;</span><span class=vh>Next product</span></label></div>
+<div class=slide><label class=arr for=s4><span aria-hidden=true>&lsaquo;</span><span class=vh>Previous product</span></label><div class=sl-body><a href=https://github.com/Supprocom/NativeAllocationManagement/blob/main/README.md><strong>NativeAllocationManagement</strong></a><p class=what>Analyzer-enforced native allocators for predictable memory management in .NET.</p><p class=for>For .NET code with hot loops that need temporary buffers, output of unknown size, data handed to native code, the GPU or another thread, or large working sets.</p></div><label class=arr for=s6><span aria-hidden=true>&rsaquo;</span><span class=vh>Next product</span></label></div>
+<div class=slide><label class=arr for=s5><span aria-hidden=true>&lsaquo;</span><span class=vh>Previous product</span></label><div class=sl-body><a href=https://github.com/Supprocom/OpenSimplexNoise/blob/main/README.md><strong>OpenSimplexNoise</strong></a><p class=what>Deterministic 2D, 3D, and 4D OpenSimplex noise for .NET.</p><p class=for>For C# code that needs deterministic 2D, 3D or 4D noise, including where sampling cannot allocate managed memory.</p></div><label class=arr for=s7><span aria-hidden=true>&rsaquo;</span><span class=vh>Next product</span></label></div>
+<div class=slide><label class=arr for=s6><span aria-hidden=true>&lsaquo;</span><span class=vh>Previous product</span></label><div class=sl-body><a href=https://github.com/Supprocom/Secrets/blob/main/README.md><strong>Secrets</strong></a><p class=what>Portable secrets and local-options management for .NET with pluggable external providers.</p><p class=for>For applications that load secrets and installation-local options from ordinary .env files, and want to switch to an external secret provider without changing their code.</p></div><label class=arr for=s1><span aria-hidden=true>&rsaquo;</span><span class=vh>Next product</span></label></div>
+</div>
+<div class=dots><label for=s1><span class=vh>CSharp2CUDA</span></label><label for=s2><span class=vh>JSONColdStore</span></label><label for=s3><span class=vh>LlamaSharp.ToolCallEnvelopes</span></label><label for=s4><span class=vh>MathBlocks</span></label><label for=s5><span class=vh>NativeAllocationManagement</span></label><label for=s6><span class=vh>OpenSimplexNoise</span></label><label for=s7><span class=vh>Secrets</span></label></div>
+</div>
+<p class=note>The license covers every Supprocom project published under the AGPL-3.0, including ones published later, while your subscription is ongoing.</p>
+</section>
+
 <section class="section wrap" id=terms aria-labelledby=terms-title>
-<div class=bar><h2 class=label id=terms-title>01 / before you buy</h2></div>
+<div class=bar><h2 class=label id=terms-title>02 / before you buy</h2></div>
 <div class=terms>
 <div class=term><h3>Businesses only</h3><p>We may ask for your business's legal name, address and registration or tax number. If they are invalid, not given within 30 days, or don't show that you are a business, we may end your subscription and refund it.</p></div>
 <div class=term><h3>Which tier?</h3><p>If your business has employees, choose Enterprise. Contractors don't count. Non-profits can choose Solo &amp; Non-profit.</p></div>
@@ -101,7 +125,7 @@
 </section>
 
 <section class="section wrap" id=faq aria-labelledby=faq-title>
-<div class=bar><h2 class=label id=faq-title>02 / questions</h2></div>
+<div class=bar><h2 class=label id=faq-title>03 / questions</h2></div>
 <div class=faq>
 <div><h3>Do I need one license per project, developer or product?</h3><p>No, one subscription covers every Supprocom project, everyone who works for your business and all your products, while it's ongoing. Each separate company needs its own.</p></div>
 <div><h3>I'm a contractor for a company that already has one. Do I need my own?</h3><p>No, while you work for them, their license covers what you build and deliver for them. For other clients or your own products, you need your own subscription or the AGPL-3.0.</p></div>
@@ -112,20 +136,6 @@
 <div><h3>Can I use AI coding assistants on code that uses these libraries?</h3><p>Yes, if you take reasonable steps so the provider doesn't train on your code, such as turning training off.</p></div>
 <div><h3>I'm using it for a personal project. Do I need this?</h3><p>No, you can use it for free under the AGPL-3.0, as long as you follow its terms. The commercial license is only for businesses that don't want to follow them.</p></div>
 </div>
-</section>
-
-<section class="section wrap" id=products aria-labelledby=products-title>
-<div class=bar><h2 class=label id=products-title>03 / supprocom products</h2><a class=label href=https://github.com/orgs/Supprocom/repositories>All repositories &rarr;</a></div>
-<ul class="libs products">
-<li><a href=https://github.com/Supprocom/CSharp2CUDA/blob/main/README.md><strong>CSharp2CUDA</strong><span>Turns regular C# static methods into CUDA code.</span><span class=for>For C# programs that want to move bounded, value-oriented numerical code onto a GPU, without rewriting it in CUDA or learning CUDA syntax.</span></a></li>
-<li><a href=https://github.com/Supprocom/JSONColdStore/blob/main/README.md><strong>JSONColdStore</strong><span>File-based JSON storage for EFC apps that need local cold data without a database server.</span><span class=for>For local applications that want durable, file-based JSON storage without managing a database server, for cold or append-heavy records such as logs, history, messages and events.</span></a></li>
-<li><a href=https://github.com/Supprocom/LlamaSharp.ToolCallEnvelopes/blob/main/README.md><strong>LlamaSharp.ToolCallEnvelopes</strong><span>Schema-derived grammars and JSON envelopes for LlamaSharp tool calls.</span><span class=for>For .NET 10 applications that run a local LlamaSharp model and want one JSON shape for answers and tool requests, with prompt, grammar and parser kept together.</span></a></li>
-<li><a href=https://github.com/Supprocom/MathBlocks/blob/main/README.md><strong>MathBlocks</strong><span>Deterministic typed computation graphs for parallel CPU and CUDA execution in .NET.</span><span class=for>For .NET 10 programs that build typed computation graphs and need the same result on CoreCLR and CUDA. You don't need CUDA to build programs or evaluate them on CoreCLR.</span></a></li>
-<li><a href=https://github.com/Supprocom/NativeAllocationManagement/blob/main/README.md><strong>NativeAllocationManagement</strong><span>Analyzer-enforced native allocators for predictable memory management in .NET.</span><span class=for>For .NET code with hot loops that need temporary buffers, output of unknown size, data handed to native code, the GPU or another thread, or large working sets.</span></a></li>
-<li><a href=https://github.com/Supprocom/OpenSimplexNoise/blob/main/README.md><strong>OpenSimplexNoise</strong><span>Deterministic 2D, 3D, and 4D OpenSimplex noise for .NET.</span><span class=for>For C# code that needs deterministic 2D, 3D or 4D noise, including where sampling cannot allocate managed memory.</span></a></li>
-<li><a href=https://github.com/Supprocom/Secrets/blob/main/README.md><strong>Secrets</strong><span>Portable secrets and local-options management for .NET with pluggable external providers.</span><span class=for>For applications that load secrets and installation-local options from ordinary .env files, and want to switch to an external secret provider without changing their code.</span></a></li>
-</ul>
-<p class=note>The license covers every Supprocom project published under the AGPL-3.0, including ones published later, while your subscription is ongoing.</p>
 <div class=again><p>Ready? Choose your tier at the top.</p><a href=#main-content>Choose a tier <span aria-hidden=true>&uarr;</span></a></div>
 </section>
 </main>
