@@ -80,6 +80,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .price .billed{margin-top:6px;color:var(--ink);font-size:13px;font-weight:700}
 .hint{margin:10px 0 0;color:var(--gray);font-size:13px}
 .confirm{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:start;gap:12px;margin-top:16px;padding:14px 16px;border:1px dashed var(--line);border-radius:10px;font-size:14px;line-height:1.5;cursor:pointer}
+.confirm+.confirm{margin-top:8px}
 .confirm a{color:var(--lime);text-underline-offset:2px}
 .confirm input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--lime)}
 .go{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;margin-top:16px;padding:16px 20px;border:0;border-radius:10px;background:var(--lime);color:var(--dark);font:700 17px/1 var(--sans);cursor:pointer;transition:filter 150ms ease}
@@ -88,8 +89,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .fine{margin:12px 0 0;color:var(--gray);font-size:13px;text-align:center}
 
 .pitch{padding-top:8px}
-.pitch h2{margin:0;font-size:clamp(26px,3vw,40px);line-height:1.1;letter-spacing:-.01em}
-.pitch>p{margin:16px 0 0;color:var(--gray);font-size:17px;max-width:520px}
+.pitch>p{margin:0;color:var(--ink);font-size:19px;line-height:1.5;max-width:520px}
 .checks{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px}
 .checks li{display:grid;grid-template-columns:24px 1fr;gap:10px;color:var(--gray);font-size:16px}
 .checks strong{color:var(--ink)}
