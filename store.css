@@ -103,11 +103,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .fine{margin:12px 0 0;color:var(--gray);font-size:13px;text-align:center}
 
 .side{min-width:0}
-.products .bar{padding-bottom:10px;margin-bottom:16px}
 .pitch{padding-top:34px}
-.pitch>p{margin:0;color:var(--gray);font-size:19px;font-weight:700;line-height:1.5;max-width:520px}
+.pitch>p{margin:0;color:var(--gray);font-size:15px;font-weight:700;line-height:1.5;max-width:520px}
 .checks{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px}
-.checks li{display:grid;grid-template-columns:24px 1fr;gap:10px;color:var(--gray);font-size:16px}
+.checks li{display:grid;grid-template-columns:24px 1fr;gap:10px;color:var(--gray);font-size:13px;line-height:1.5}
 .checks strong{color:var(--ink)}
 .checks li::before{content:"✓";color:var(--lime);font-weight:700}
 
