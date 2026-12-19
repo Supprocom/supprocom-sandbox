@@ -8,7 +8,7 @@
 <meta name=description content="The Supprocom Commercial License: use every Supprocom .NET library in closed-source products, while your subscription is ongoing. EUR 1 / month, billed yearly at EUR 12, for one-person businesses and non-profits, EUR 100 / month or EUR 1,000 / year for businesses, + VAT where it applies.">
 <title>Supprocom Commercial License</title>
 <link rel=icon href=security/avatar.png>
-<link rel=stylesheet href="store.css?v=2026-12-19.7">
+<link rel=stylesheet href="store.css?v=2026-12-19.8">
 </head>
 <body>
 <a class=skip href=#main-content>Skip to content</a>
@@ -20,14 +20,15 @@
 <main id=main-content>
 <div class="store wrap">
 <div class=buy>
+<input class=pick type=radio id=t-free name=tier aria-describedby=t-free-for>
 <input class=pick type=radio id=t-small name=tier aria-describedby=t-small-for>
 <input class=pick type=radio id=t-ent-m name=tier aria-describedby=t-ent-for>
 <input class=pick type=radio id=t-ent-y name=tier aria-describedby=t-ent-for>
-<input class=pick type=radio id=t-free name=tier aria-describedby=t-free-for>
 <h1 class="eyebrow label" id=buy-title>Supprocom Commercial License</h1>
 <p class=lede>Pick your tier. The paid tiers are for businesses only and are paid on Paddle's checkout.</p>
 <p class="tiers-title label" id=tiers-title>Choose your tier</p>
 <div class=tiers role=group aria-labelledby=tiers-title>
+<label class="tier-card t-free" for=t-free><span class=dot aria-hidden=true></span><span><span class=tier-name>Free under AGPL-3.0</span><span class=tier-for id=t-free-for>For open source and personal projects</span></span><span class=price><span class=amt><strong>EUR 0</strong></span></span></label>
 <label class="tier-card t-small" for=t-small><span class=dot aria-hidden=true></span><span><span class=tier-name>Solo &amp; Non-profit</span><span class=tier-for id=t-small-for>For one-person businesses and non-profits.</span></span><span class=price><span class=amt><strong>EUR 1</strong><span class=unit>/ month</span></span><span class=billed>billed yearly</span><span class=vat>+ VAT where it applies</span></span></label>
 <div class="tier-card t-ent">
 <label class=tier-head for=t-ent-m><span class=dot aria-hidden=true></span><span><span class=tier-name>Enterprise</span><span class=tier-for id=t-ent-for>For businesses.</span></span><span class=price><span class=amt><strong>EUR 100</strong><span class=unit>/ month</span></span><span class=vat>+ VAT where it applies</span></span></label>
@@ -36,7 +37,6 @@
 <label class="bill-opt b-y" for=t-ent-y><span class=dot aria-hidden=true></span><span>EUR 1,000 / year, <strong>2 months free</strong></span><span class=vat>+ VAT where it applies</span></label>
 </div>
 </div>
-<label class="tier-card t-free" for=t-free><span class=dot aria-hidden=true></span><span><span class=tier-name>Free under AGPL-3.0</span><span class=tier-for id=t-free-for>For open source and personal projects</span></span><span class=price><span class=amt><strong>EUR 0</strong></span></span></label>
 </div>
 <button class="go go-off" type=button disabled>Choose a tier to continue</button>
 <form class="paid paid-small" method=get action="https://mkn8rn.sandbox.paddle.io/pay/hsc_01ma5g8rw2j30ndqmbnyfmzh6g_rmk1zxy0n1w2g4sjj1th6rg7gkx5y1nh">
