@@ -224,7 +224,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 @keyframes car-vis{0%,15.428%{visibility:visible}15.429%,100%{visibility:hidden}}
 @keyframes car-vis1{0%,14.286%{visibility:visible}14.287%,100%{visibility:hidden}}
 @keyframes dot-roll{0%,14.286%{background:var(--lime)}14.287%,100%{background:var(--line)}}
-.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+.terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
 .term{padding:22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
 .term h3{margin:0 0 8px;font-size:18px}
 .term p{margin:0;color:var(--gray);font-size:15px}
@@ -256,6 +256,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 
 @media(max-width:900px){
   .store{grid-template-columns:1fr;padding-block:20px 48px}
+  .terms{grid-template-columns:1fr}
 }
 @media(max-width:600px){
   .wrap{width:min(calc(100% - 32px),var(--max))}
@@ -268,7 +269,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
   .bill{margin-left:0}
   .bill-opt .vat{flex-basis:100%;margin-left:22px}
   .price .or-year{white-space:normal}
-  .terms,.faq{grid-template-columns:1fr}
+  .faq{grid-template-columns:1fr}
   .slide{padding:16px 12px 12px}
   .sl-name{font-size:18px}
   .sl-head{font-size:16px}
