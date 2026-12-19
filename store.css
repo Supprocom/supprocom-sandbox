@@ -49,7 +49,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .tier-card:hover{border-color:#609f4f}
 .tier-card.t-ent,.tier-card.t-large{display:block;cursor:default}
 .tier-head{display:grid;grid-template-columns:22px minmax(0,1fr) auto;align-items:center;gap:14px;cursor:pointer}
-.bill{display:grid;gap:8px;margin:12px 0 2px 36px}
+.bill{display:none;gap:8px;margin:12px 0 2px 36px}
+#t-ent-m:checked~.tiers .t-ent .bill,#t-ent-y:checked~.tiers .t-ent .bill,#t-large-m:checked~.tiers .t-large .bill,#t-large-y:checked~.tiers .t-large .bill{display:grid}
 .bill-opt{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;font-size:14px;line-height:1.3;cursor:pointer}
 .bill-opt:hover{border-color:#4a5d50}
 .bill-opt .dot{flex:none;width:16px;height:16px}
