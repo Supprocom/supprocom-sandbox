@@ -45,7 +45,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .tier-card.t-ent{border-color:var(--tier-ent)}
 .tier-card.t-small{border-color:var(--tier-solo)}
 .tier-card.t-free{border-color:var(--tier-free)}
-.tier-card:hover{border-color:#4a5d50}
+.tier-card:hover{border-color:#518246}
 .tier-card.t-ent{display:block;cursor:default}
 .tier-head{display:grid;grid-template-columns:22px minmax(0,1fr) auto;align-items:center;gap:14px;cursor:pointer}
 .bill{display:grid;gap:8px;margin:12px 0 2px 36px}
