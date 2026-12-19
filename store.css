@@ -104,6 +104,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .checks li{display:grid;grid-template-columns:24px 1fr;gap:10px;color:var(--gray);font-size:14px;line-height:1.5}
 .checks strong{color:var(--ink)}
 .checks li::before{content:"✓";color:var(--lime);font-weight:700}
+.checks .sub{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:4px}
+.checks .sub li{grid-template-columns:12px 1fr;gap:4px}
+.checks .sub li::before{content:"•";color:var(--gray);font-weight:400;font-size:10px;line-height:21px}
 
 /* Sections with the numbered bar */
 .section{padding-block:56px}
