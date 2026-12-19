@@ -63,7 +63,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 #t-small:checked~.tiers .t-small .dot::after,#t-ent-m:checked~.tiers .t-ent .tier-head .dot::after,#t-ent-y:checked~.tiers .t-ent .tier-head .dot::after,#t-large-m:checked~.tiers .t-large .tier-head .dot::after,#t-large-y:checked~.tiers .t-large .tier-head .dot::after,#t-large-m:checked~.tiers .lb-m .dot::after,#t-large-y:checked~.tiers .lb-y .dot::after,#t-ent-m:checked~.tiers .b-m .dot::after,#t-ent-y:checked~.tiers .b-y .dot::after,#t-free:checked~.tiers .t-free .dot::after{background:var(--lime)}
 #t-small:focus-visible~.tiers .t-small,#t-ent-m:focus-visible~.tiers .b-m,#t-ent-y:focus-visible~.tiers .b-y,#t-large-m:focus-visible~.tiers .lb-m,#t-large-y:focus-visible~.tiers .lb-y,#t-free:focus-visible~.tiers .t-free{outline:2px solid var(--lime);outline-offset:3px}
 .t-free .price strong{color:var(--gray)}
-#t-free:checked~.tiers .tier-card:not(.t-free) :is(.tier-for,.billed,.price .vat,.or-year),#t-small:checked~.tiers .tier-card:not(.t-small) :is(.tier-for,.billed,.price .vat,.or-year),#t-ent-m:checked~.tiers .tier-card:not(.t-ent) :is(.tier-for,.billed,.price .vat,.or-year),#t-ent-y:checked~.tiers .tier-card:not(.t-ent) :is(.tier-for,.billed,.price .vat,.or-year),#t-large-m:checked~.tiers .tier-card:not(.t-large) :is(.tier-for,.billed,.price .vat,.or-year),#t-large-y:checked~.tiers .tier-card:not(.t-large) :is(.tier-for,.billed,.price .vat,.or-year){display:none}
 .free-panel{display:none;margin-top:22px;padding:18px;border:1px solid var(--line);border-radius:10px;background:var(--panel-2)}
 .paid{display:none}
 #t-small:checked~.paid-small,#t-ent-m:checked~.paid-ent-m,#t-ent-y:checked~.paid-ent-y,#t-large-m:checked~.paid-large-m,#t-large-y:checked~.paid-large-y{display:block}
@@ -85,7 +84,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .price .vat{margin-top:3px;color:var(--gray);font-size:13px;line-height:1.25}
 .price .or-year{margin-top:3px;color:var(--gray);font-size:13px;line-height:1.25}
 .price .or-year strong{color:var(--lime);font-size:inherit;line-height:inherit}
-#t-small:checked~.tiers .t-small :is(.tier-for,.price),#t-ent-m:checked~.tiers .t-ent .tier-head :is(.tier-for,.price),#t-ent-y:checked~.tiers .t-ent .tier-head :is(.tier-for,.price),#t-large-m:checked~.tiers .t-large .tier-head :is(.tier-for,.price),#t-large-y:checked~.tiers .t-large .tier-head :is(.tier-for,.price){display:none}
+#t-free:checked~.tiers .t-free .tier-for,#t-small:checked~.tiers .t-small :is(.tier-for,.price),#t-ent-m:checked~.tiers .t-ent .tier-head :is(.tier-for,.price),#t-ent-y:checked~.tiers .t-ent .tier-head :is(.tier-for,.price),#t-large-m:checked~.tiers .t-large .tier-head :is(.tier-for,.price),#t-large-y:checked~.tiers .t-large .tier-head :is(.tier-for,.price){display:none}
 .bill-opt .vat{margin-left:auto;color:var(--gray);font-size:13px;white-space:nowrap}
 @container (width < 396px){.t-ent .bill-opt .vat{flex-basis:100%;margin-left:24px}}
 @container (width < 408px){.t-large .bill-opt .vat{flex-basis:100%;margin-left:24px}}
