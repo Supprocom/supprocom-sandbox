@@ -31,17 +31,15 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .nav a:hover{color:var(--dark);background:var(--lime)}
 
 /* Store: buy box first */
-.store{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:start;padding-block:12px 10px}
-.buy{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px clamp(22px,3vw,34px)}
-.buy .eyebrow{margin:0 0 10px;color:var(--lime);font-weight:400;line-height:inherit}
-.buy .lede{margin:12px 0 0;color:var(--gray);font-size:15px}
+.store{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:start;padding-block:8px 10px}
+.buy{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px clamp(22px,3vw,34px)}
+.buy .eyebrow{margin:0 0 12px;color:var(--lime);font-weight:400;line-height:inherit}
 /* The three radios come first in .buy and belong to no form, so Enter on a radio submits nothing.
    :checked ~ sibling rules style the cards and show the chosen tier's own form, or the free panel. */
 .buy{position:relative}
 .pick{position:absolute;top:0;left:0;width:1px;height:1px;margin:0;opacity:0}
-.tiers-title{margin:20px 0 12px;color:var(--gray)}
-.tiers{display:grid;gap:10px}
-.tier-card{display:grid;grid-template-columns:22px minmax(0,1fr) auto;align-items:center;gap:14px;padding:13px 18px;border:1px solid var(--line);border-radius:10px;background:var(--panel-2);cursor:pointer;transition:border-color 150ms ease,background-color 150ms ease}
+.tiers{display:grid;gap:8px}
+.tier-card{display:grid;grid-template-columns:22px minmax(0,1fr) auto;align-items:center;gap:14px;padding:10px 18px;border:1px solid var(--line);border-radius:10px;background:var(--panel-2);cursor:pointer;transition:border-color 150ms ease,background-color 150ms ease}
 .tier-card.t-large{border-color:var(--tier-large)}
 .tier-card.t-ent{border-color:var(--tier-ent)}
 .tier-card.t-small{border-color:var(--tier-small)}
@@ -49,11 +47,11 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .tier-card:hover{border-color:#609f4f}
 .tier-card.t-ent,.tier-card.t-large{display:block;cursor:default}
 .tier-head{display:grid;grid-template-columns:22px minmax(0,1fr) auto;align-items:center;gap:14px;cursor:pointer}
-.bill{display:none;gap:8px;margin:12px 0 2px;container-type:inline-size}
+.bill{display:none;gap:6px;margin:10px 0 2px;container-type:inline-size}
 #t-small:checked~.tiers .t-small .bill,#t-ent-m:checked~.tiers .t-ent .bill,#t-ent-y:checked~.tiers .t-ent .bill,#t-large-m:checked~.tiers .t-large .bill,#t-large-y:checked~.tiers .t-large .bill{display:grid}
-.bill-opt{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;font-size:14px;line-height:1.3;cursor:pointer}
+.bill-opt{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;font-size:14px;line-height:1.3;cursor:pointer}
 .bill-opt:hover{border-color:#4a5d50}
-.t-small .bill{grid-column:1/-1;margin-top:-2px}
+.t-small .bill{grid-column:1/-1;margin-top:-4px}
 .bill-opt .dot{flex:none;width:16px;height:16px}
 .bill-opt .dot::after{width:8px;height:8px}
 .bill-opt strong{color:var(--lime)}
@@ -65,11 +63,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 #t-small:checked~.tiers .t-small .dot::after,#t-ent-m:checked~.tiers .t-ent .tier-head .dot::after,#t-ent-y:checked~.tiers .t-ent .tier-head .dot::after,#t-large-m:checked~.tiers .t-large .tier-head .dot::after,#t-large-y:checked~.tiers .t-large .tier-head .dot::after,#t-large-m:checked~.tiers .lb-m .dot::after,#t-large-y:checked~.tiers .lb-y .dot::after,#t-ent-m:checked~.tiers .b-m .dot::after,#t-ent-y:checked~.tiers .b-y .dot::after,#t-free:checked~.tiers .t-free .dot::after{background:var(--lime)}
 #t-small:focus-visible~.tiers .t-small,#t-ent-m:focus-visible~.tiers .b-m,#t-ent-y:focus-visible~.tiers .b-y,#t-large-m:focus-visible~.tiers .lb-m,#t-large-y:focus-visible~.tiers .lb-y,#t-free:focus-visible~.tiers .t-free{outline:2px solid var(--lime);outline-offset:3px}
 .t-free .price strong{color:var(--gray)}
+#t-free:checked~.tiers .tier-card:not(.t-free) :is(.tier-for,.billed,.price .vat,.or-year),#t-small:checked~.tiers .tier-card:not(.t-small) :is(.tier-for,.billed,.price .vat,.or-year),#t-ent-m:checked~.tiers .tier-card:not(.t-ent) :is(.tier-for,.billed,.price .vat,.or-year),#t-ent-y:checked~.tiers .tier-card:not(.t-ent) :is(.tier-for,.billed,.price .vat,.or-year),#t-large-m:checked~.tiers .tier-card:not(.t-large) :is(.tier-for,.billed,.price .vat,.or-year),#t-large-y:checked~.tiers .tier-card:not(.t-large) :is(.tier-for,.billed,.price .vat,.or-year){display:none}
 .free-panel{display:none;margin-top:22px;padding:18px;border:1px solid var(--line);border-radius:10px;background:var(--panel-2)}
 .paid{display:none}
-#t-small:checked~.paid-small,#t-ent-m:checked~.paid-ent-m,#t-ent-y:checked~.paid-ent-y,#t-large-m:checked~.paid-large-m,#t-large-y:checked~.paid-large-y{display:contents}
+#t-small:checked~.paid-small,#t-ent-m:checked~.paid-ent-m,#t-ent-y:checked~.paid-ent-y,#t-large-m:checked~.paid-large-m,#t-large-y:checked~.paid-large-y{display:block}
 #t-small:checked~.go-off,#t-ent-m:checked~.go-off,#t-ent-y:checked~.go-off,#t-large-m:checked~.go-off,#t-large-y:checked~.go-off,#t-free:checked~.go-off{display:none}
-.go.go-off{margin-top:20px;background:var(--panel-2);color:var(--gray);border:1px dashed var(--line);cursor:default}
+.go.go-off{margin-top:14px;background:var(--panel-2);color:var(--gray);border:1px dashed var(--line);cursor:default}
 #t-free:checked~.free-panel{display:block}
 .free-lead{margin:0;font-weight:700;font-size:17px}
 .free-panel .all-repos{display:inline-block;margin-top:14px;color:var(--lime);text-decoration:none}
@@ -90,23 +89,20 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .bill-opt .vat{margin-left:auto;color:var(--gray);font-size:13px;white-space:nowrap}
 @container (width < 396px){.t-ent .bill-opt .vat{flex-basis:100%;margin-left:24px}}
 @container (width < 408px){.t-large .bill-opt .vat{flex-basis:100%;margin-left:24px}}
-.confirm{display:grid;grid-template-columns:24px minmax(0,1fr);align-items:start;gap:12px;margin-top:16px;font-size:14px;line-height:1.4;cursor:pointer}
-.confirm+.confirm{margin-top:10px}
+.confirm{display:grid;grid-template-columns:24px minmax(0,1fr);align-items:start;gap:10px;margin-top:12px;font-size:12px;line-height:1.45;cursor:pointer}
+.confirm+.confirm{margin-top:8px}
 .confirm a{color:var(--lime);text-underline-offset:2px}
-.confirm input{width:24px;height:24px;margin:-2px 0 0;accent-color:var(--lime)}
-.confirm input,.confirm a{scroll-margin-bottom:84px}
-.go{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;margin-top:16px;padding:16px 20px;border:0;border-radius:10px;background:var(--lime);color:var(--dark);font:700 17px/1 var(--sans);cursor:pointer;transition:filter 150ms ease}
-.go{position:sticky;bottom:12px;z-index:2;container-type:scroll-state}
-@container scroll-state(stuck:bottom){.go::before{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 -6px 18px 2px rgba(0,0,0,.6);pointer-events:none}}
+.confirm input{width:24px;height:24px;margin:-3px 0 0;accent-color:var(--lime)}
+.go{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;margin-top:14px;padding:14px 20px;border:0;border-radius:10px;background:var(--lime);color:var(--dark);font:700 17px/1 var(--sans);cursor:pointer;transition:filter 150ms ease}
 .go:hover{filter:brightness(1.08)}
 .go.go-off:hover{filter:none}
-.fine{margin:12px 0 0;color:var(--gray);font-size:13px;text-align:center}
+.fine{margin:8px 0 0;color:var(--gray);font-size:13px;text-align:center}
 
 .side{min-width:0}
 .pitch{padding-top:34px}
 .pitch>p{margin:0;color:var(--gray);font-size:15px;font-weight:700;line-height:1.5;max-width:520px}
 .checks{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px}
-.checks li{display:grid;grid-template-columns:24px 1fr;gap:10px;color:var(--gray);font-size:13px;line-height:1.5}
+.checks li{display:grid;grid-template-columns:24px 1fr;gap:10px;color:var(--gray);font-size:14px;line-height:1.5}
 .checks strong{color:var(--ink)}
 .checks li::before{content:"✓";color:var(--lime);font-weight:700}
 
