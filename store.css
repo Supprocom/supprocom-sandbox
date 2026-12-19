@@ -83,6 +83,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .price .unit{color:var(--gray);font-size:15px}
 .price .billed{margin-top:5px;color:var(--ink);font-size:13px;font-weight:700;line-height:1.25}
 .price .vat{margin-top:3px;color:var(--gray);font-size:13px;line-height:1.25}
+.price .or-year{margin-top:3px;color:var(--gray);font-size:13px;line-height:1.25}
+.price .or-year strong{color:var(--lime);font-size:inherit;line-height:inherit}
+#t-ent-m:checked~.tiers .t-ent .or-year,#t-ent-y:checked~.tiers .t-ent .or-year,#t-large-m:checked~.tiers .t-large .or-year,#t-large-y:checked~.tiers .t-large .or-year{display:none}
 .bill-opt .vat{margin-left:auto;color:var(--gray);font-size:13px;white-space:nowrap}
 .hint{margin:10px 0 0;color:var(--gray);font-size:13px}
 .confirm{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:start;gap:12px;margin-top:16px;padding:14px 16px;border:1px dashed var(--line);border-radius:10px;font-size:14px;line-height:1.5;cursor:pointer}
@@ -263,6 +266,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
   .price strong{font-size:22px}
   .bill{margin-left:0}
   .bill-opt .vat{flex-basis:100%;margin-left:26px}
+  .price .or-year{white-space:normal}
   .terms,.faq{grid-template-columns:1fr}
   .slide{grid-template-columns:44px minmax(0,1fr) 44px;gap:8px;padding:20px 10px}
   .sl-name{font-size:18px}
